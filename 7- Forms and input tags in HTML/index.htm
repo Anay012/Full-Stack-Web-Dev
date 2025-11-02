@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Forms</title>
+</head>
+<body>
+    <h2>Form to apply for job</h2>
+    <form action="post">
+        <DIV>
+        <label  for="name">Enter your name:</label>
+        <input id="name" type="name" placeholder="Enter Your name"  autofocus required>
+        </DIV>
+        <div>
+        <input id="male" type="radio" value="male" name="gender">
+        <label for="male">Male</label>
+        <input id="female" type="radio" value="female" name="gender">
+        <label for="female">Female</label>
+        </div>
+        <div>
+            <input id="subscribe" type="checkbox" name="subscribed" value="yes">
+            <label for="subscribe">Is subscribed</label>
+        </div>
+        <div>
+            <select name="fruits" id="fruits">
+                <option value="select Fruit">Select your fruit</option>
+                <option value="Apple">Apple</option>
+                <option value="Banana">Banana</option>
+                <option value="Orange">Orange</option>
+                <option value="Strawberry">Strawberry</option>
+                <option value="Mango">Mango</option>
+            </select>
+        </div>
+        <div>
+        <label for="comment">Feedback</label>
+        <br>
+        <textarea name="comment" id="comment" rows="3" cols="50"></textarea>
+        </div>
+    </form>
+</body>
+</html>
